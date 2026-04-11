@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">[NO]passcodes</string>
+    <string name="app_name_display">Settings</string>
+
+    <!-- Status -->
+    <string name="status_safe">Protected</string>
+    <string name="status_warning">Warning</string>
+    <string name="status_locked">Locked</string>
+    <string name="status_nuked">Wiped</string>
+
+    <!-- Canary -->
+    <string name="canary_timer_label">Check-in Timer</string>
+    <string name="canary_time_remaining">Time remaining: %1$s</string>
+    <string name="feed_canary">Feed Canary</string>
+    <string name="canary_enabled">Canary Enabled</string>
+    <string name="canary_disabled">Canary Disabled</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_security">Security Alerts</string>
+    <string name="notification_channel_canary">Canary Alerts</string>
+    <string name="notification_channel_updates">System Updates</string>
+
+    <!-- Update Notifications (Fake) -->
+    <string name="notification_update_title">System Update Available</string>
+    <string name="notification_update_text">A new update for %1$s is ready to install</string>
+    <string name="notification_update_urgent">Urgent Update Required</string>
+    <string name="notification_update_urgent_text">Immediate update required for %1$s or system functions may be disrupted</string>
+
+    <!-- PIN -->
+    <string name="enter_pin">Enter PIN</string>
+    <string name="confirm_pin">Confirm PIN</string>
+    <string name="pin_mismatch">PINs do not match</string>
+    <string name="pin_invalid">Invalid PIN</string>
+    <string name="pin_set_success">PIN set successfully</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="pin_management">PIN Management</string>
+    <string name="canary_settings">Canary Settings</string>
+    <string name="trigger_settings">Trigger Settings</string>
+    <string name="shortcut_settings">Shortcut Settings</string>
+    <string name="escalation_settings">Escalation Settings</string>
+    <string name="detection_settings">Physical Detection</string>
+    <string name="key_sequence_settings">Key Sequence</string>
+
+    <!-- Panic Mode -->
+    <string name="panic_activated">Panic Mode Activated</string>
+    <string name="panic_locked">Device Locked</string>
+    <string name="panic_escalated">Escalating to Wipe</string>
+
+    <!-- Nuke Mode -->
+    <string name="nuke_activated">Nuclear Wipe Initiated</string>
+
+    <!-- Test Mode -->
+    <string name="test_mode">Test Mode</string>
+    <string name="test_success">Test Completed Successfully</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_panic">Lock Screen</string>
+    <string name="shortcut_nuke">Clean Data</string>
+    <string name="shortcut_test">Check Status</string>
+    <string name="shortcut_canary">Timer</string>
+
+    <!-- Actions -->
+    <string name="action_enable">Enable</string>
+    <string name="action_disable">Disable</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_reset">Reset</string>
+
+    <!-- Time Formats -->
+    <string name="time_format_hours">%1$dh %2$dm</string>
+    <string name="time_format_minutes">%1$dm %2$ds</string>
+    <string name="time_format_seconds">%1$ds</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="panic"
+        android:enabled="true"
+        android:icon="@drawable/ic_lock"
+        android:shortcutShortLabel="@string/shortcut_panic"
+        android:shortcutLongLabel="@string/shortcut_panic">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.nopasscodes"
+            android:targetClass="com.nopasscodes.ui.main.MainActivity"
+            android:extra="action=panic" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="nuke"
+        android:enabled="true"
+        android:icon="@drawable/ic_warning"
+        android:shortcutShortLabel="@string/shortcut_nuke"
+        android:shortcutLongLabel="@string/shortcut_nuke">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.nopasscodes"
+            android:targetClass="com.nopasscodes.ui.main.MainActivity"
+            android:extra="action=nuke" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="test"
+        android:enabled="true"
+        android:icon="@drawable/ic_settings"
+        android:shortcutShortLabel="@string/shortcut_test"
+        android:shortcutLongLabel="@string/shortcut_test">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.nopasscodes"
+            android:targetClass="com.nopasscodes.ui.main.MainActivity"
+            android:extra="action=test" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="canary"
+        android:enabled="true"
+        android:icon="@drawable/ic_canary"
+        android:shortcutShortLabel="@string/shortcut_canary"
+        android:shortcutLongLabel="@string/shortcut_canary">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.nopasscodes"
+            android:targetClass="com.nopasscodes.ui.main.MainActivity"
+            android:extra="action=canary" />
+    </shortcut>
+</shortcuts>

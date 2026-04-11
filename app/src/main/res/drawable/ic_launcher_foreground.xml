@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Neon gradient circle background -->
+    <defs>
+        <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <item android:offset="0%" android:color="#FF10F0"/>
+            <item android:offset="50%" android:color="#BF00FF"/>
+            <item android:offset="100%" android:color="#00BFFF"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Outer glow -->
+    <path
+        android:fillColor="#40FF10F0"
+        android:pathData="M54,12 A42,42 0 1,1 53.99,12 Z"/>
+
+    <!-- Main circle with gradient -->
+    <path
+        android:fillColor="url(#neonGradient)"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z"/>
+
+    <!-- Inner dark circle -->
+    <path
+        android:fillColor="#1A0A30"
+        android:pathData="M54,26 A28,28 0 1,1 53.99,26 Z"/>
+
+    <!-- [NO] text - stylized -->
+    <path
+        android:fillColor="#FF10F0"
+        android:pathData="M40,48 L44,48 L44,60 L40,60 Z"/>
+    <path
+        android:fillColor="#FF10F0"
+        android:pathData="M48,48 C56,48 60,52 60,54 C60,56 56,60 48,60 C40,60 36,56 36,54 C36,52 40,48 48,48 Z"/>
+    <path
+        android:fillColor="#BF00FF"
+        android:pathData="M50,48 L54,48 L50,60 Z"/>
+    <path
+        android:fillColor="#BF00FF"
+        android:pathData="M60,48 L68,48 L68,60 L64,60 L64,54 L64,60 L60,60 Z"/>
+
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#00BFFF"
+        android:pathData="M70,42 A3,3 0 1,1 70.01,42 Z"/>
+    <path
+        android:fillColor="#00BFFF"
+        android:pathData="M74,52 A2,2 0 1,1 74.01,52 Z"/>
+</vector>

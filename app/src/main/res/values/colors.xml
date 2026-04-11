@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- NEON GRADIENT THEME - Electric Pink to Purple to Blue -->
+
+    <!-- Primary Gradient Colors -->
+    <color name="neon_pink">#FF10F0</color>
+    <color name="neon_pink_bright">#FF69B4</color>
+    <color name="neon_purple">#BF00FF</color>
+    <color name="neon_purple_bright">#DA70D6</color>
+    <color name="neon_blue">#00BFFF</color>
+    <color name="neon_blue_bright">#00FFFF</color>
+    <color name="neon_cyan">#00E5FF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#1A0A2E</color>
+    <color name="primary_dark">#0D051A</color>
+    <color name="primary_variant">#2A1050</color>
+
+    <!-- Secondary Colors - Neon Accent -->
+    <color name="secondary">#FF10F0</color>
+    <color name="secondary_variant">#DA70D6</color>
+
+    <!-- Gradient Overlay Colors -->
+    <color name="gradient_start">#FF10F0</color>
+    <color name="gradient_middle">#BF00FF</color>
+    <color name="gradient_end">#00BFFF</color>
+
+    <!-- Status Colors - Neon Style -->
+    <color name="status_safe">#00FF7F</color>
+    <color name="status_warning">#FFD700</color>
+    <color name="status_danger">#FF3131</color>
+    <color name="status_locked">#BF00FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E0E0FF</color>
+    <color name="text_disabled">#8080A0</color>
+
+    <!-- Background Colors - Dark with Purple Tint -->
+    <color name="background">#0A0015</color>
+    <color name="surface">#1A0A30</color>
+    <color name="surface_variant">#2A1A50</color>
+
+    <!-- Pin Pad Colors - Neon Glow -->
+    <color name="pin_button_background">#2A1A50</color>
+    <color name="pin_button_pressed">#4A2A80</color>
+    <color name="pin_dot_filled">#FF10F0</color>
+    <color name="pin_dot_empty">#4A3060</color>
+
+    <!-- Neon Glow Effects -->
+    <color name="neon_glow_pink">#80FF10F0</color>
+    <color name="neon_glow_purple">#80BF00FF</color>
+    <color name="neon_glow_blue">#8000BFFF</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#1F0F35</color>
+    <color name="card_border">#3D1F5C</color>
+
+    <!-- Notification Colors -->
+    <color name="notification_update_bg">#2A1050</color>
+    <color name="notification_urgent_bg">#5A1030</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#CC000000</color>
+    <color name="frozen_overlay">#F0150A20</color>
+</resources>
