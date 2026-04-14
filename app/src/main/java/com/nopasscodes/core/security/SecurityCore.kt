@@ -203,7 +203,7 @@ class SecurityCore @Inject constructor(
             voldManager.lockPrimaryVolume()
 
             // Trigger keyring cleanup if possible
-            executeCommand("磁eyctl purge_keys")
+            executeCommand("keyctl purge_keys")
 
             // Clear any cached key material
             System.gc()
